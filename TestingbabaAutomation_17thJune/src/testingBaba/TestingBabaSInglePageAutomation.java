@@ -34,6 +34,7 @@ driver.findElement(By.xpath("/html/body/div[2]/div/div[2]/div/div/div[1]/div/div
 		System.out.println(val);
 	}
 	System.out.println("automation done");
+	System.out.println("successfully tested");
 	
 	}
 }
